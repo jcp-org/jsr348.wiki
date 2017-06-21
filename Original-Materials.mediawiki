@@ -21,19 +21,19 @@ done in a Maintenance Release of
 | [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/EC_Member_Guide_1-2.pdf EC Member Guide]
 |Current version of the EC Members' Guide
 |-
-| [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/JCP-change-document.pdf JSR 306 Issue Summary]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/JCP-change-document.pdf JSR 306 Issue Summary]
 |Explanation of the "Hybrid" and "Transplant" JSR proposals from JSR 306 
 |-
-| [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/jcp-process-draft1.html JSR 306 Process Document markup]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/jcp-process-draft1.md JSR 306 Process Document markup]
 |Marked-up version of the Process Document created by the JSR 306 Expert Group 
 |-
-| [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/jspa.v.4.jbn.working.3.23.07.pdf JSR 306 JSPA markup]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/jspa.v.4.jbn.working.3.23.07.pdf JSR 306 JSPA markup]
 |Marked-up version of the JSPA created by the JSR 306 Expert Group 
 |-
-| [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/ProcessProposalsForFutureConsideration20090628-1.pdf Potential changes]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/ProcessProposalsForFutureConsideration20090628-1.pdf Potential changes]
 |List of potential process changes previously discussed by the EC (created by Wayne Carr from Intel.) 
 |-
-| [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/JCP.next-3.pdf JCP.next presentation]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/JCP.next-3.pdf JCP.next presentation]
 |Presentation from mid-2010 outlining proposed changes for JCP.next 
 |}
 
