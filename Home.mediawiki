@@ -22,5 +22,5 @@ We will therefore discuss our business in public, publish all of our working mat
 * For our meeting minutes and working documents, visit the <a href="http://java.net/projects/jsr348/pages/DocumentIndex">document archive</a>.
 * We use the <a href="http://java.net/jira/browse/JSR348">issue tracker</a> to record your comments and track issues.
 
-
+[[ https://github.com/jcp-org/jsr348/blob/master/images/JSR-lifecycle.jpg ]]
 
