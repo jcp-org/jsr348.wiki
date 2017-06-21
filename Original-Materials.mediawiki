@@ -18,7 +18,7 @@ done in a Maintenance Release of
 | [http://jcp.org/aboutJava/communityprocess/JSPA2.pdf JSPA]
 |The current version of the JSPA
 |-
-| [/files/Original%20source%20materials/EC_Member_Guide_1-2.pdf EC Member Guide]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Original%20source%20materials/EC_Member_Guide_1-2.pdf EC Member Guide]
 |Current version of the EC Members' Guide
 |-
 | [http://java.net/projects/jsr348/downloads/download/Original%20source%20materials/JCP-change-document.pdf JSR 306 Issue Summary]
