@@ -13,11 +13,11 @@
 |-
 | [ https://github.com/jcp-org/jsr348/issues Our Issue Tracker ]
 |-
-| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Maintenance-SEP-07-2011.html Proposed new Maintenance Release process]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Maintenance-SEP-07-2011.md Proposed new Maintenance Release process]
 |-
-| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Membership-SEP-07-2011.html Notes on categories of Membership]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Membership-SEP-07-2011.md Notes on categories of Membership]
 |-
-| [ https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Schedule.html The schedule we're working towards ]
+| [ https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/Schedule.md The schedule we're working towards ]
 |-
-| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/JSR2-List-September%2028.html List of changes proposed for follow-on JSR]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Working%20documents/JSR2-List-September%2028.md List of changes proposed for follow-on JSR]
 |}
