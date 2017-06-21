@@ -1,0 +1,76 @@
+== Expert Group and Working Group meeting materials ==
+
+{|- border="1"
+!Meeting
+!Agenda & Materials
+!Minutes & Updated Materials
+|-
+|September 29 teleconference
+| [http://java.net/projects/jsr348/downloads/download/Meeting%20Materials/2011-09-29-Agenda.md Agenda]
+|  [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-09-29-Minutes.md Minutes]
+|-
+|September 21 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-09-21-Agenda.html Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-09-21-Minutes.md Minutes]
+|-
+|September 9 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-09-09-Agenda.md Agenda]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/OpenIssues-2011-09-09.md Open issues]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-09-09-Minutes.md Minutes]
+|-
+|August 31 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-31-Agenda.md Agenda]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/OpenIssues-2011-08-31.md Open issues]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-31-Minutes.md Minutes]
+|-
+|August 25 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-25-Agenda.md Agenda]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/OpenIssues-2011-08-24.md Open issues]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-25-Minutes.md Minutes]
+|-
+|August 17 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-17-Agenda.md Agenda]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/OpenIssues-2011-08-17.md Open issues]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-17-Minutes.md Minutes]
+|-
+|August 5 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-05-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-08-05-Minutes.md Minutes]
+|-
+|July 29 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-07-29-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-07-29-Minutes.md Minutes]
+|-
+|July 20 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-07-20-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-07-20-Minutes.md Minutes]
+|-
+|June 29 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-06-29-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-29-Minutes.md Minutes]
+|-
+|June 22 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-06-22-Agenda.md Agenda]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesWorking%20documents/JSR1-list-June21.md Updated JSR1 list with task statuses and TODO list ]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-22-Minutes.md Minutes]
+|-
+|June 15 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-06-15-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-15-Minutes.md Minutes]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesWorking%20documents/JSR1-list-June15.md Updated JSR1 list with task statuses and TODO list ]
+|-
+|June 8 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-08-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-08-Minutes.md Minutes]
+<br/> [https://github.com/jcp-org/jsr348/tree/master/filesWorking%20documents/JSR1-list-June08.md Updated JSR1 list with tasks and assignments]
+|-
+|June 7 teleconference (during EC meeting)
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/JSR348-update-060711.pdf Presentation]
+| [https://github.com/jcp-org/jsr348/tree/master/files/Meeting%20Materials/2011-06-07-Minutes.md Minutes]
+|-
+|June1 teleconference
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-06-01-Agenda.md Agenda]
+| [https://github.com/jcp-org/jsr348/tree/master/filesMeeting%20Materials/2011-06-01-Minutes.md Minutes]
+|}
+
+Materials from meetings held before the formal approval of the JSR can be found [WG-Meetings here].
