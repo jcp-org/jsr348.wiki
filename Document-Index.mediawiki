@@ -1,5 +1,5 @@
 == JSR 348 Document Archive ==
 
-* [[OriginalMaterials | Original source materials (the input into this JSR)]]
+* [[Original Materials | Original source materials (the input into this JSR)]]
 * [[EG-WG-Meetings | Expert Group and Working Group meeting materials]]
-* [[WorkingDocuments | Working documents (the output from this JSR)]]
+* [[Working Documents | Working documents (the output from this JSR)]]
